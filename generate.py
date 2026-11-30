@@ -27,13 +27,13 @@ GAP = 3  # characters between the art and the info column
 
 THEMES = {
     "dark": dict(
-        bg="#161b22", border="#30363d", text="#c9d1d9", art="#c9d1d9",
+        bg="#161b22", text="#c9d1d9", art="#c9d1d9",
         dot="#484f58", key="#d2a8ff", green="#7ee787", yellow="#e3b341",
         orange="#ffa657", blue="#79c0ff", red="#ff7b72", cyan="#56d4dd",
         muted="#8b949e",
     ),
     "light": dict(
-        bg="#f6f8fa", border="#d0d7de", text="#24292f", art="#57606a",
+        bg="#f6f8fa", text="#24292f", art="#57606a",
         dot="#afb8c1", key="#8250df", green="#1a7f37", yellow="#9a6700",
         orange="#bc4c00", blue="#0969da", red="#cf222e", cyan="#1b7c83",
         muted="#6e7781",
@@ -198,7 +198,7 @@ def svg(theme, art, info):
     width = round(info_x + WIDTH * CHAR_W + PAD_X)
     height = round(2 * PAD_Y + (len(info) - 1) * LINE_H + FONT_SIZE)
 
-    style = "\n".join(f".{k}{{fill:{v}}}" for k, v in t.items() if k not in ("bg", "border"))
+    style = "\n".join(f".{k}{{fill:{v}}}" for k, v in t.items() if k != "bg")
     # each frame is visible for 1/FRAMES of the loop; negative delays stagger them
     step = SPIN_SECONDS / FRAMES
     style += (
@@ -212,8 +212,7 @@ def svg(theme, art, info):
         f'viewBox="0 0 {width} {height}" font-family="ui-monospace, SFMono-Regular, '
         f'Menlo, Consolas, \'Liberation Mono\', monospace" font-size="{FONT_SIZE}px">',
         f"<style>\ntext{{white-space:pre}}\n{style}\n</style>",
-        f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" '
-        f'fill="{t["bg"]}" stroke="{t["border"]}"/>',
+        f'<rect width="{width}" height="{height}" fill="{t["bg"]}"/>',
     ]
 
     # art, vertically centered against the info column
