@@ -16,7 +16,7 @@ text{white-space:pre}
 @keyframes spin{0%{visibility:visible}1.6667%{visibility:hidden}100%{visibility:hidden}}
 @media (prefers-reduced-motion:reduce){.f{animation:none}.f0{visibility:visible}}
 </style>
-<rect width="1141" height="734" fill="#f6f8fa"/>
+<rect width="1141" height="734" fill="#ffffff"/>
 <text x="36" y="78.0" class="art f f0" style="animation-delay:-6.00s" xml:space="preserve">
 <tspan x="36" dy="0">               @@@@@$$$$$$$$$</tspan>
 <tspan x="36" dy="22">            $$$$$$$$#########$$$</tspan>
@@ -1840,7 +1840,7 @@ text{white-space:pre}
 <text x="508.0" y="540" xml:space="preserve"><tspan class="text">. </tspan><tspan class="cyan">X</tspan><tspan class="text">: </tspan><tspan class="dot">......................................... </tspan><tspan class="blue">@alexmuhammaddd</tspan></text>
 <text x="508.0" y="584" xml:space="preserve"><tspan class="text">- </tspan><tspan class="orange">GitHub</tspan><tspan class="dot"> -----------------------------------------------------</tspan></text>
 <text x="508.0" y="606" xml:space="preserve"><tspan class="text">. </tspan><tspan class="red">Repos</tspan><tspan class="text">: </tspan><tspan class="dot">................ </tspan><tspan class="yellow">115</tspan><tspan class="dot"> | </tspan><tspan class="red">Stars</tspan><tspan class="text">: </tspan><tspan class="dot">..................... </tspan><tspan class="yellow">5</tspan></text>
-<text x="508.0" y="628" xml:space="preserve"><tspan class="text">. </tspan><tspan class="red">Commits</tspan><tspan class="text">: </tspan><tspan class="dot">............ </tspan><tspan class="yellow">2,904</tspan><tspan class="dot"> | </tspan><tspan class="red">PRs</tspan><tspan class="text">: </tspan><tspan class="dot">..................... </tspan><tspan class="yellow">145</tspan></text>
+<text x="508.0" y="628" xml:space="preserve"><tspan class="text">. </tspan><tspan class="red">Commits</tspan><tspan class="text">: </tspan><tspan class="dot">............ </tspan><tspan class="yellow">2,904</tspan><tspan class="dot"> | </tspan><tspan class="red">PRs</tspan><tspan class="text">: </tspan><tspan class="dot">..................... </tspan><tspan class="yellow">749</tspan></text>
 <text x="508.0" y="650" xml:space="preserve"><tspan class="text">. </tspan><tspan class="red">Followers</tspan><tspan class="text">: </tspan><tspan class="dot">............. </tspan><tspan class="yellow">68</tspan><tspan class="dot"> | </tspan><tspan class="red">Following</tspan><tspan class="text">: </tspan><tspan class="dot">............... </tspan><tspan class="yellow">120</tspan></text>
 <text x="508.0" y="694" xml:space="preserve"><tspan class="muted">                              // ship it, then make it better.</tspan></text>
 </svg>
