@@ -1,8 +1,7 @@
-# Hi there, I'm AlexMuhammad! 👋
-
-### About Me
-I'm a passionate software developer with a keen interest in full-stack development, open-source contributions, and continuous learning. I enjoy solving complex problems and building efficient, scalable applications.
-
----
-
-Feel free to reach out if you have any questions or just want to connect!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg">
+  <img alt="Muh Alex Saputra — Fullstack Engineer" src="dark_mode.svg">
+</picture>
+[Website](https://alexmuhammad.tech) · [LinkedIn](https://linkedin.com/in/muh-alex-saputra) · [X](https://x.com/alexmuhammaddd)
+ 
