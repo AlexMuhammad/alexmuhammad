@@ -52,8 +52,8 @@
 . <b>X</b>: ............................. <a href="https://x.com/alexmuhammaddd">@alexmuhammaddd</a>
 &nbsp;
 - <b>GitHub Stats</b> -----------------------------------
-. <b>Repos</b>: ........... -- | <b>Stars</b>: .............. --
-. <b>Commits</b>: ......... -- | <b>Followers</b>: .......... --
+. <b>Repos</b>: .......... 115 | <b>Stars</b>: ............... 5
+. <b>Commits</b>: ........ 233 | <b>Followers</b>: .......... 68
 &nbsp;
                   // ship it, then make it better.
 </pre>
